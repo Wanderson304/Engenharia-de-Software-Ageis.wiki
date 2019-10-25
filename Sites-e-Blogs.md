@@ -1,7 +1,9 @@
 
 Sites e Blogs.
 
+[Agileschool](https://agileschool.com.br/) <br>
 [Scrum Alliance - Site](https://www.scrumalliance.org/)<br>
 [Scrum.org](https://www.scrum.org/)<br>
 [My scrum half](http://blog.myscrumhalf.com/)<br>
 [Cafe com scrum](https://cafecomscrum.com/)<br>
+
