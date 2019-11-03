@@ -7,3 +7,4 @@ Sites e Blogs.
 [My scrum half](http://blog.myscrumhalf.com/)<br>
 [Cafe com scrum](https://cafecomscrum.com/)<br>
 [Objective](https://www.objective.com.br/) <br>
+[Fattocs](http://fattocs.com/pt/) <br>
