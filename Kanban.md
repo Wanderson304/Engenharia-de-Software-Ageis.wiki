@@ -10,3 +10,7 @@
 
 [Asperco](http://aspercom.com.br/) <br>
 [leankanban - Brasil](https://leankanban.com.br/) - Envento de kanban<br>
+
+**Certificações**
+
+1 - [Kanban Essentials Professional Certificate (KEPC)](https://www.certiprof.com/pt/portfolio/certiprof-kanban-essentials-professional-certificate-ptbr/) <br>
