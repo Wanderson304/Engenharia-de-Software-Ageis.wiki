@@ -1,2 +1,2 @@
 
-**Management 3.0 **
+**Management 3.0**
