@@ -8,3 +8,4 @@ Sites e Blogs.
 [Cafe com scrum](https://cafecomscrum.com/)<br>
 [Objective](https://www.objective.com.br/) <br>
 [Fattocs](http://fattocs.com/pt/) - Engenharia de Software<br>
+[Nelson Abu Samra Rahal Junior](https://www.youtube.com/watch?v=T0-3ocFjlJY) - Canal Youtube<br>
