@@ -1,6 +1,6 @@
 **Algoritmos e Logica de programação**
 
-1 - [Cursor Algoritmos e Logica de programação](https://www.youtube.com/watch?v=GSl98EC7qaw&list=PL7A8A8BBBF907A25A&index=140) - 10 - OK <br>
+1 - [Cursor Algoritmos e Logica de programação](https://www.youtube.com/watch?v=GSl98EC7qaw&list=PL7A8A8BBBF907A25A&index=140) - 11 - OK <br>
 2 - [Curso Estrutura de Dodos](https://www.youtube.com/watch?v=S6rOYN-UiAA&list=PL8iN9FQ7_jt6H5m4Gm0H89sybzR9yaaka&index=3) <br>
 
 [QA](https://github.com/Wanderson304/Engenharia-de-Software-QA/wiki/1.---Treinamentos/_edit) <br>
