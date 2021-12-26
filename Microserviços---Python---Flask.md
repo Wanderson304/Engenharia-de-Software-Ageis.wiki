@@ -9,6 +9,7 @@
 [Introdução à Arquitetura de Microsserviços](https://www.youtube.com/watch?v=W68YMOWAcug) <br>
 [Intensivão Microsserviços](https://www.youtube.com/watch?v=n0rPo2LVmhI&list=PL5aY_NrL1rjuzBYy1Gro6IVDF1BPkPK_m) <br>
 [Entenda API Gateway DO ZERO](https://www.youtube.com/watch?v=crMkXkLIGX8) <br>
+[MicroServices & API Gateway](https://www.udemy.com/course/microservices-api-gateway/) <br>
 [FUndamentos de Microsserviços](https://www.youtube.com/watch?v=aIYzbsrXlRo&list=PLFmBNfkCoVHI-RP9frQtcROKu0v51al7y) <br
 [Microsserviços Funcionando na prática](https://www.youtube.com/watch?v=oXE9NZxA7MQ) <br>
 [Live de Python #147 - Nameko e microsserviços com Flávio Pimenta](https://www.youtube.com/watch?v=wOOjZ4kzPus) <br>
