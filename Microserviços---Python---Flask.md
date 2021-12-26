@@ -4,6 +4,11 @@
 
 **Formação**
 
+[Modelagem de Microsserviços a partir de Processos de Negócio](https://www.youtube.com/watch?v=KFq3sQFmNLA) <br>
+[Introdução à Arquitetura de Microsserviços - Henrique Lopes](https://www.youtube.com/watch?v=yx4N0zplUMQ) <br>
+[Introdução à Arquitetura de Microsserviços](https://www.youtube.com/watch?v=W68YMOWAcug) <br>
+[Intensivão Microsserviços](https://www.youtube.com/watch?v=n0rPo2LVmhI&list=PL5aY_NrL1rjuzBYy1Gro6IVDF1BPkPK_m) <br>
+[FUndamentos de Microsserviços](https://www.youtube.com/watch?v=aIYzbsrXlRo&list=PLFmBNfkCoVHI-RP9frQtcROKu0v51al7y) <br
 [Microsserviços Funcionando na prática](https://www.youtube.com/watch?v=oXE9NZxA7MQ) <br>
 [Live de Python #147 - Nameko e microsserviços com Flávio Pimenta](https://www.youtube.com/watch?v=wOOjZ4kzPus) <br>
 
