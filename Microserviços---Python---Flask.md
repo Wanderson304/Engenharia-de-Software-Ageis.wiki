@@ -6,7 +6,7 @@
 
 [Modelagem de Microsserviços a partir de Processos de Negócio](https://www.youtube.com/watch?v=KFq3sQFmNLA) <br>
 [Introdução à Arquitetura de Microsserviços - Henrique Lopes](https://www.youtube.com/watch?v=yx4N0zplUMQ) - OK <br>
-[Introdução à Arquitetura de Microsserviços](https://www.youtube.com/watch?v=W68YMOWAcug) - ... <br>
+[Introdução à Arquitetura de Microsserviços](https://www.youtube.com/watch?v=W68YMOWAcug) - 25:00 ... <br>
 [Intensivão Microsserviços](https://www.youtube.com/watch?v=n0rPo2LVmhI&list=PL5aY_NrL1rjuzBYy1Gro6IVDF1BPkPK_m) <br>
 [Entenda API Gateway DO ZERO](https://www.youtube.com/watch?v=crMkXkLIGX8) <br>
 [MicroServices & API Gateway](https://www.udemy.com/course/microservices-api-gateway/) <br>
