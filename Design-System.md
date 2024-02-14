@@ -1,7 +1,7 @@
 **Design System**
 
 Associado a [Engenharia de Software UX](https://github.com/Wanderson304/Engenharia-de-Software-UX/wiki/Forma%C3%A7%C3%A3o) <br>
-Associado a [TOGAF](https://github.com/Wanderson304/GSTI-Gestao-de-Infraestrutura-de-TI/wiki/0-Framework-TOGAF) <br>
+Associado a [Arquitetura Corporativa](https://github.com/Wanderson304/GSTI-Governaca-de-TI/wiki/1.0-%E2%80%90-Arquitetura-Corporativa) <br>
 
 [Doc Entendendo Design Systems]() <br>
 
