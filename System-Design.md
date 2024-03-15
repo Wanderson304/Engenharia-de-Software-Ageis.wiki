@@ -1,16 +1,17 @@
-**Design System**
+**System Design**
 
 Associado a [Engenharia de Software UX](https://github.com/Wanderson304/Engenharia-de-Software-UX/wiki/Forma%C3%A7%C3%A3o) <br>
 Associado a [Arquitetura Corporativa](https://github.com/Wanderson304/GSTI-Governaca-de-TI/wiki/1.0-%E2%80%90-Arquitetura-Corporativa) <br>
 
-[Doc Entendendo Design Systems]() <br>
-
 [Entendendo Design Systems](https://brasil.uxdesign.cc/entendendo-design-system-f375bbb6f704) <br>
+[SYSTEM DESIGN: ESCALANDO UM SISTEMA PARA MILHÕES DE USUÁRIOS](https://www.youtube.com/watch?v=jpGGfSV_QWw) <br>
+
 [Afinal, o que é Design System?](https://brasil.uxdesign.cc/afinal-o-que-%C3%A9-design-system-448c257b0021) <br>
 [Design Systems: exemplos práticos](https://www.alura.com.br/artigos/design-systems-exemplos-praticos) <br>
 [6 awesome design system examples you can clone](https://webflow.com/blog/design-system-examples?utm_source=google&utm_medium=search&utm_campaign=Google-Search-Dynamic-Search-Ads-Global-BBSS&utm_term=dsa-1480385100845___617245336966___ss_paid-bb&gclid=EAIaIQobChMIxZGqh_PF_QIVrSlMCh3D2QJaEAAYASAAEgL0KvD_BwE) <br>
 [Technical Documentation: What is the difference between HLD, LLD, DLD?](https://huspi.com/blog-open/what-the-differences-lld-hld-dld/) <br>
 [How to Crack Any System Design Interview](https://www.youtube.com/watch?v=UC5xf8FbdJc&list=PLCRMIe5FDPseVvwzRiCQBmNOVUIZSSkP8&index=4) <br>
+[Maratona System Design](https://www.youtube.com/watch?v=Z-7vxmCj3dQ&list=PLs-l5bSgIMhAIi4QIWvzwdyoTFXj9CDFv) <br>
 
 **HLD**
 
