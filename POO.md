@@ -4,3 +4,8 @@
 
 [POO: o que é programação orientada a objetos?](https://www.alura.com.br/artigos/poo-programacao-orientada-a-objetos) <br>
 [Livro POO](https://programacao-orientada-a-objetos.online/) <br>
+
+**Outros**
+
+[????]() <br>
+[????]() <br>
