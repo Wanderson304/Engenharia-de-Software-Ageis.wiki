@@ -1,6 +1,6 @@
 **POO**
 
-Associdado a [Dev-NodeJS/PPO](https://github.com/Wanderson304/Dev-NodeJS/wiki/PPO) <br>
+Associado a [Dev-NodeJS/PPO](https://github.com/Wanderson304/Dev-NodeJS/wiki/PPO) <br>
 
 [Doc PDF](https://www.facom.ufu.br/~flavio/poo/files/04-poo1-java-completo.pdf) - [[Leia até pg. 90]]<br>
 
