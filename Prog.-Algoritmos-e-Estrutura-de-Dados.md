@@ -1,6 +1,6 @@
 **Algoritmos e Logica de programação**
 
-0 - [Curso para crianças](https://br.progkids.com/minecraft) <br>
+0 - [Curso para crianças](https://br.progkids.com/minecraft) - OK <br>
 1 - [Cursor Algoritmos e Logica de programação](https://www.youtube.com/watch?v=GSl98EC7qaw&list=PL7A8A8BBBF907A25A&index=140) - 12 - OK <br>
 2 - [Curso Estrutura de Dodos](https://www.youtube.com/watch?v=S6rOYN-UiAA&list=PL8iN9FQ7_jt6H5m4Gm0H89sybzR9yaaka&index=3) - 2 - OK <br>
 3 - [Estruturas de Dados e Algoritmos + LeetCode](https://www.youtube.com/watch?v=-C6lhl69ayc) <br>
