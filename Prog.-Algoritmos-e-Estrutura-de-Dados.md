@@ -12,4 +12,5 @@
 
 [Algoritmo SELECTION SORT | Algoritmos de Ordenação](https://www.youtube.com/watch?v=ZT_dT8yn48s&list=PL5TJqBvpXQv4l7nH-08fMfyl7aDFNW_fC) <br>
 [Os dois principais algoritmos de classificação](https://www.youtube.com/watch?v=LbzxIHPStmw) <br>
+[Matrizes - Curso de Python](https://www.youtube.com/watch?v=zBLCSLW5Y54) <br>
 [A Árvore de Decisão - Algoritmos de Aprendizado de Máquinas](https://www.youtube.com/watch?v=aNrdgC0lIZ8) <br>
