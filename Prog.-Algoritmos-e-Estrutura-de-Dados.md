@@ -14,3 +14,7 @@
 [Os dois principais algoritmos de classificação](https://www.youtube.com/watch?v=LbzxIHPStmw) <br>
 [Matrizes - Curso de Python](https://www.youtube.com/watch?v=zBLCSLW5Y54) <br>
 [A Árvore de Decisão - Algoritmos de Aprendizado de Máquinas](https://www.youtube.com/watch?v=aNrdgC0lIZ8) <br>
+[Top 30 Array Interview Questions and Answers for Programmers](https://javarevisited.blogspot.com/2015/06/top-20-array-interview-questions-and-answers.html#ixzz8vp3qLQ5u) <br>
+[Top 21 String Programming Interview Questions for Beginners and Experienced Developers](https://medium.com/javarevisited/top-21-string-programming-interview-questions-for-beginners-and-experienced-developers-56037048de45) <br>
+[Top 20 Linked List Coding Problems from Technical Interviews](https://medium.com/javarevisited/top-20-linked-list-coding-problems-from-technical-interviews-90b64d2df093) <br>
+[Top 25 Recursion Interview Questions Answers for Coding Interviews](https://javarevisited.blogspot.com/2021/09/top-10-recursion-interview-questions.html#ixzz8vp4nDTcn)<br>
