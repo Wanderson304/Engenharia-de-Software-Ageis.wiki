@@ -5,6 +5,8 @@
 2 - [Curso Estrutura de Dodos](https://www.youtube.com/watch?v=S6rOYN-UiAA&list=PL8iN9FQ7_jt6H5m4Gm0H89sybzR9yaaka&index=3) - OK<br>
 3 - [Estruturas de Dados e Algoritmos](https://www.youtube.com/watch?v=QRPbHdm05dk&list=PLucm8g_ezqNpHdoSlPrLMB1Ga8dBrNRsz) - Aula 02 - ...  <br>
 4.1 - [Algoritmo Passo a Passo: Aprendendo Pensar como Programador](https://www.udemy.com/course/curso-de-algoritmo-passo-a-passo-/?couponCode=KEEPLEARNING) <br>
+4.1 - [Algoritmos e Estruturas de Dados I](https://www.youtube.com/playlist?list=PL_JAaU8k6DQXxJ_HL_kiy8_jXzGs6e6EH) <br>
+4.1 - [Algoritmos e Estruturas de Dados II](https://www.youtube.com/playlist?list=PL_JAaU8k6DQWM74ymD8VS9jsAnyYr5cXw) <br>
 4.2 - [Estrutura de Dados e Algoritmos em Python: O Guia Completo](https://www.udemy.com/course/estrutura-de-dados-e-algoritmos-python-guia-completo/?couponCode=KEEPLEARNING) <br>
 
 
