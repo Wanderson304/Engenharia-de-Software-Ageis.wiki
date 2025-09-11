@@ -1,5 +1,7 @@
 **UML - Modelagem de Software**
 
+Associado a  [Engenharia de Requisitos](https://github.com/Wanderson304/Engenharia-de-Software-Ageis/wiki/Engenharia-de-Requisitos) <br>
+
 **Treinamentos**
 
 1 - [UML - Modelagem de software do início ao fim](https://www.udemy.com/course/uml-modelagem-de-software-do-inicio-ao-fim/) <br>
