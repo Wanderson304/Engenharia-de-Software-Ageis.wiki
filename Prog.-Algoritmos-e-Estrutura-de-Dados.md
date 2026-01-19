@@ -11,6 +11,8 @@
 
 **Outros**
 
+[Hackerearth](https://www.hackerearth.com/practice/algorithms/sorting/bubble-sort/visualize/) - Simulador para solução de algoritmos <br>
+
 [Listas, Pilhas e Filas em Estruturas de Dados](https://www.youtube.com/watch?v=OwiHoj-mAi8&list=PLucm8g_ezqNpHdoSlPrLMB1Ga8dBrNRsz&index=3) - [[TOP]]<br>
 [Ordenação de Vetores com o método Selection Sort - Lógica de Programação](https://www.youtube.com/watch?v=N8iBOuoqtJE&list=PLucm8g_ezqNpHdoSlPrLMB1Ga8dBrNRsz&index=4) <br>
 [Algoritmo SELECTION SORT | Algoritmos de Ordenação](https://www.youtube.com/watch?v=ZT_dT8yn48s&list=PL5TJqBvpXQv4l7nH-08fMfyl7aDFNW_fC) <br>
